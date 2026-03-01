@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="description" content="P-Energy: expert solar installations, contact us for energy solutions, reliable service and premium materials.">
+  <title>P-Energy | Solar Installation Experts</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero-image">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Powering Your Future<br>
+          <span class="highlight">with the Best Solar Solutions</span>
+        </h1>
+        <p class="subtitle">
+          Trusted experts. Premium materials. Outstanding results.
+        </p>
+        <div class="cta-buttons">
+          <a href="https://wa.me/2348131950377" class="cta whatsapp">WhatsApp</a>
+          <a href="mailto:pharoah595@gmail.com" class="cta email">Email Us</a>
+          <a href="https://facebook.com/yourpage" class="cta facebook">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  
+  <main>
+    <section class="about">
+  <div class="container about-content">
+    <h2>About P-Energy</h2>
+    <div class="about-columns">
+      <div class="about-text">
+        <p>
+          <strong>P-Energy</strong> delivers top-rated solar installations designed for reliability, cost savings, and sustainability. Our passionate team combines technical expertise with premium materials, ensuring every project exceeds customer expectations.
+        </p>
+        <ul>
+          <li><strong>Experience:</strong> Years of hands-on installation in homes, businesses, and communities.</li>
+          <li><strong>Best-in-class Materials:</strong> Only the latest, most durable, and energy-efficient products.</li>
+          <li><strong>Tech-driven Service:</strong> Modern tools and smart solutions for a seamless experience.</li>
+          <li><strong>Customer Support:</strong> Quick consultations, transparent quotes, and after-sales care.</li>
+        </ul>
+      </div>
+      <div class="about-side">
+        <div class="about-highlight">
+          <span>100+ installations completed</span>
+        </div>
+        <div class="about-highlight">
+          <span>Renewable & eco-friendly focus</span>
+        </div>
+        <div class="about-highlight">
+          <span>5-star customer satisfaction</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    <section class="gallery">
+      <div class="container">
+        <h2>Our most Recent projects</h2>
+        <div class="slider" id="slider">
+          <button class="slider-btn slider-btn-left" onclick="moveSlide(-1)">&#8592;</button>
+          <div class="slider-images">
+            <img src="images/installation.webp" alt="Solar Installation 1" class="slider-image active">
+            <img src="images/installation1.webp" alt="Solar Installation 2" class="slider-image">
+            <img src="images/installation2.webp" alt="Premium Material" class="slider-image">
+            <img src="images/installation3.webp" alt="solar" loading="lazy" class="slider-image">
+            <img src="images/installation4.webp" alt="Solar Panels" loading="lazy" class="slider-image">
+            <img src="images/installation5.webp" alt="Solar Setup" loading="lazy" class="slider-image">
+            <img src="images/installation6.webp" alt="Solar Work" loading="lazy" class="slider-image">
+            <img src="images/installation7.webp" alt="Solar Energy" loading="lazy" class="slider-image">
+            <img src="images/installation8.webp" alt="Solar System" loading="lazy" class="slider-image">
+            <img src="images/installation9.webp" alt="Solar Panels" loading="lazy" class="slider-image">
+            <img src="images/installation10.webp" alt="Solar Setup" loading="lazy" class="slider-image">
+            <img src="images/installation11.webp" alt="Solar Work" loading="lazy" class="slider-image">
+            <img src="images/installation12.webp" alt="Solar Energy" loading="lazy" class="slider-image">
+            <img src="images/installation13.webp" alt="Solar System" loading="lazy" class="slider-image">
+            <img src="images/installation14.webp" alt="solar" loading="lazy" class="slider-image">
+            <img src="images/installation15.webp" alt="Premium Material" loading="lazy" class="slider-image">
+          </div>
+          <button class="slider-btn slider-btn-right" onclick="moveSlide(1)">&#8594;</button>
+        </div>
+      </div>
+    </section>
+    <section class="testimonials">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <blockquote>“Fast service, high-quality panels. My new system works perfectly!” — A. Adewale</blockquote>
+        <blockquote>“Great advice and installation. Would recommend to anyone!” — S. Bello</blockquote>
+      </div>
+    </section>
+    <section class="faq">
+  <div class="container faq-content">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>How long does a solar installation take?</h3>
+        <p>Most home installations are completed within 24 hours, depending on site conditions and system size.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What materials do you use?</h3>
+        <p>We only use modern, industry-leading solar panels and components for durability and maximum efficiency.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How soon can I see savings?</h3>
+        <p>Many customers see a noticeable reduction in their electricity bill within the first month of installation.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do you offer warranties?</h3>
+        <p>Yes, all installations include warranty protection for both hardware and workmanship.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I get a free site assessment?</h3>
+        <p>Absolutely—contact us today for a free site consultation and no-obligation quote.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="contact">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <form id="contactForm" autocomplete="on">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit">Send Message</button>
+      <div id="formResponse" style="margin-top:10px;"></div>
+    </form>
+    <p class="direct-links">
+      Or reach us directly:
+      <a href="https://wa.me/2348131950377">WhatsApp</a> |
+      <a href="mailto:Pharoah595@gmail.com">Email</a> |
+      <a href="https://facebook.com/yourpage">Facebook</a>
+    </p>
+  </div>
+</section>
+
+    <section class="contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p>Message us for a free solar consultation and installation quote.</p>
+        <div class="cta-buttons">
+          <a href="https://wa.me/2348131950377" class="cta whatsapp">WhatsApp</a>
+          <a href="mailto:Pharoah595@gmail.com" class="cta email">Email Us</a>
+          <a href="https://facebook.com/yourpage" class="cta facebook">Facebook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <small>&copy; 2025 P-Energy. All rights reserved. | Designed by Abigal</small>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
